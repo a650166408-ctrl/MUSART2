@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MUSART, galería de arte virtual: explora obras clásicas por periodo artístico.">
+  <title>Inicio | MUSART</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="encabezado">
+    <a class="marca" href="index.html">
+      <!-- COLOCA AQUÍ TU LOGO: img/logo.png -->
+      <img src="img/logo.png" alt="Logo de MUSART" class="logo" width="40" height="40">
+      <span>MUSART</span>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburguesa" aria-label="Abrir o cerrar el menú"><span></span><span></span><span></span></label>
+    <nav class="menu" aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="pages/renacimiento.html">Renacimiento</a></li>
+        <li><a href="pages/barroco.html">Barroco</a></li>
+        <li><a href="pages/neoclasicismo.html">Neoclasicismo</a></li>
+        <li><a href="pages/rococo.html">Rococó</a></li>
+        <li><a href="pages/romanticismo.html">Romanticismo</a></li>
+        <li><a href="pages/acerca.html">Acerca de</a></li>
+        <li><a href="pages/contacto.html">Contáctanos</a></li>
+      </ul>
+    </nav>
+    <a class="btn-buscar" href="pages/buscar.html" aria-label="Ir al buscador de obras"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-texto">
+        <h1 id="hero-titulo">Explora la historia del arte</h1>
+        <!-- EDITA ESTE TEXTO -->
+        <p>Descubre las obras más icónicas de los principales periodos artísticos en nuestra Galería de Arte Virtual</p>
+        <a class="btn" href="#periodos">Explorar colecciones</a>
+      </div>
+      <figure class="hero-imagen">
+        <!-- IMAGEN PRINCIPAL: img/hero.jpg -->
+        <img src="img/hero.jpg" alt="Obra principal del banner de MUSART">
+      </figure>
+    </section>
+
+    <section id="periodos" class="seccion" aria-labelledby="periodos-titulo">
+      <h2 id="periodos-titulo">Periodos artísticos</h2>
+      <ul class="grid-periodos">
+        <li>
+          <a href="pages/renacimiento.html">
+            <img src="img/periodo-renacimiento.jpg" alt="Detalle de una obra del periodo Renacimiento" loading="lazy">
+            <span>Renacimiento</span>
+          </a>
+        </li>
+        <li>
+          <a href="pages/barroco.html">
+            <img src="img/periodo-barroco.jpg" alt="Detalle de una obra del periodo Barroco" loading="lazy">
+            <span>Barroco</span>
+          </a>
+        </li>
+        <li>
+          <a href="pages/neoclasicismo.html">
+            <img src="img/periodo-neoclasicismo.jpg" alt="Detalle de una obra del periodo Neoclasicismo" loading="lazy">
+            <span>Neoclasicismo</span>
+          </a>
+        </li>
+        <li>
+          <a href="pages/rococo.html">
+            <img src="img/periodo-rococo.jpg" alt="Detalle de una obra del periodo Rococó" loading="lazy">
+            <span>Rococó</span>
+          </a>
+        </li>
+        <li>
+          <a href="pages/romanticismo.html">
+            <img src="img/periodo-romanticismo.jpg" alt="Detalle de una obra del periodo Romanticismo" loading="lazy">
+            <span>Romanticismo</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="seccion" aria-labelledby="destacadas-titulo">
+      <h2 id="destacadas-titulo">Obras destacadas</h2>
+      <div class="grid-obras">
+        <article class="tarjeta">
+          <a href="pages/obra.html">
+            <figure>
+              <img src="img/destacada-1.jpg" alt="Descripción de la obra: Título de la obra 1" loading="lazy">
+              <figcaption><h3>Título de la obra 1</h3><p>Nombre del artista</p></figcaption>
+            </figure>
+          </a>
+        </article>
+        <article class="tarjeta">
+          <a href="pages/obra.html">
+            <figure>
+              <img src="img/destacada-2.jpg" alt="Descripción de la obra: Título de la obra 2" loading="lazy">
+              <figcaption><h3>Título de la obra 2</h3><p>Nombre del artista</p></figcaption>
+            </figure>
+          </a>
+        </article>
+        <article class="tarjeta">
+          <a href="pages/obra.html">
+            <figure>
+              <img src="img/destacada-3.jpg" alt="Descripción de la obra: Título de la obra 3" loading="lazy">
+              <figcaption><h3>Título de la obra 3</h3><p>Nombre del artista</p></figcaption>
+            </figure>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-marca">
+      <strong>MUSART</strong>
+      <img src="img/logo.png" alt="Logo de MUSART" class="logo-pie" width="48" height="48">
+      <p>Arte que inspira en un solo lugar</p>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <address><a href="tel:+529613038481">+52 961 303 8481</a></address>
+    </div>
+    <div>
+      <h2>Correo</h2>
+      <address><a href="mailto:Musart@gmail.com">Musart@gmail.com</a></address>
+    </div>
+    <div>
+      <h2>Síguenos</h2>
+      <ul class="redes">
+        <!-- PEGA AQUÍ LOS ENLACES REALES DE TUS REDES -->
+        <li><a href="#" aria-label="Facebook de MUSART"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M15 8h-1.5A1.5 1.5 0 0 0 12 9.5V21M9.5 13H15"/></svg></a></li>
+        <li><a href="#" aria-label="Instagram de MUSART"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a></li>
+        <li><a href="#" aria-label="TikTok de MUSART"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M14 3v12.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2 4.2 5 4.5"/></svg></a></li>
+      </ul>
+    </div>
+    <div>
+      <h2><a href="pages/acerca.html">Acerca de nosotros</a></h2>
+    </div>
+  </footer>
+</body>
+</html>
