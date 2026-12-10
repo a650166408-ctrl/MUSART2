@@ -226,8 +226,3 @@ dd{margin:0}
   .marca span{font-size:.9rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
-
-.texto p{
-  text-align:justify;
-  hyphens:auto;   /* evita huecos grandes entre palabras */
-}
